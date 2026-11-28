@@ -8,4 +8,8 @@ No reference imagery is included in this starter. Use `rights/asset-register.csv
 
 | Reference | Era | Design purpose | Rights / distribution | Date |
 | --- | --- | --- | --- | --- |
-| To be selected in SW-004 | Vanilla / Classic Era target | City outline, districts, key silhouettes | Reference only until reviewed | Not yet recorded |
+| [Blizzard Entertainment — WoW Classic City Tour: Stormwind](https://news.blizzard.com/en-us/article/23149291/wow-classic-city-tour-stormwind) | WoW Classic; орієнтир Vanilla / Classic Era | План районів, канали й зв'язки; підтверджено наявність The Park у джерелі | Лише зовнішнє посилання для спостереження; зображення й ресурси не включені, дозволу на поширення реконструкції не встановлено | 2026-11-28 |
+
+SW-004: зберігаємо вже описані в `docs/02-map-design.uk.md` вхід/мости, Торговий квартал, Старе місто, Квартал магів, Соборний район, Квартал дворфів, Парк і Фортецю. Парк і відсутність порту — прийнята межа нашого дизайну. Це журнал орієнтирів, не початок побудови всього міста; масштаб та точне компонування ще не затверджені.
+
+Переглянуто текст офіційної сторінки та її посилання на карту. Завантаження зображення через вебінструмент завершилося помилкою; детальне візуальне звірення геометрії не виконано. SW-004 закрито для вибору епохи, джерела й переліку районів, а не для перевірки точного планування.
