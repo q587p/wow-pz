@@ -1,6 +1,6 @@
 # SW-001 — Establish the local Build 42 baseline
 
-Milestone: M0. Task state: todo. Evidence stage: planned. Parent acceptance: SW-002–SW-005 in the roadmap.
+Milestone: M0. Task state: blocked. Evidence stage: statically_checked (repository and observed environment only). Parent acceptance: SW-002–SW-005 in the roadmap.
 
 ## Outcome
 
@@ -30,3 +30,17 @@ City generation, mass tile creation, importing WoW assets, a server, publication
 ## Review
 
 Review only changed files and the evidence used. Report completion separately from the unresolved runtime proof that belongs to M1. Start M1 after this increment is reviewed.
+
+## Результат інкременту — 2026-11-28
+
+Незалежну частину виконано й передано на рев'ю. M0 залишається `blocked`, оскільки SW-002 та SW-003 ще не пройдені. [Звіт, докази, точні перевірки та мінімальна передача роботи](../evidence/M0-environment.md).
+
+| Підзадача | Прогрес / доказ | Результат і залежність |
+| --- | --- | --- |
+| SW-001 | blocked / statically_checked | Встановлено ОС, Python, patch 42.22.2, revision, public branch, Steam build ID; приватні шляхи в ігнорованому local.json. Редактори й повний профіль невідомі. |
+| SW-002 | blocked / planned | Бінарні файли й PNG-набір тайлів у перевірених місцях не знайдені. Потрібні їхні локальні шляхи, версії та фактичний запуск кожного редактора. Вебреліз — лише кандидат. |
+| SW-003 | blocked / statically_checked | Runtime 256/8 підтверджено встановленою грою. Описано кандидат Native256 і реальну GUI-команду експорту; source grid, origin, version folder та required files не затверджені без локального комплекту. Доведення export/load належить M1. |
+| SW-004 | done / statically_checked | Збережено Vanilla / Classic Era, парк, без порту; обрано офіційний Blizzard City Tour і заповнено журнал у references/README.md. Наявний перелік районів не розширено. |
+| SW-005 | done / statically_checked | Каркас збережено, checker пройдено, source/runtime/evidence розділено, описано ручний цикл без пакувальника чи deployment helper. Doctor/runtime blockers залишені явними. |
+
+Export, завантаження мапи, спавн, колізії, лут, save/reload: **NOT_RUN**. Ізольований запуск процесу гри для читання версії не є smoke test. Наступний малий крок після рев'ю — розблокувати SW-002; не починати будувати місто чи M1 автоматично.

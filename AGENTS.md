@@ -25,6 +25,13 @@ User communication and product/design documentation: Ukrainian. Prompts, identif
 
 Routine local, reversible work is authorized. Do not ask permission at each step or treat unknown technical fields as a reason to stop all useful work. A meaningful increment should finish with a concrete result or a precise external dependency. If blocked, complete independent work, write the smallest manual checklist, and label affected tests `NOT_RUN`. Report a persistent stall, including one approaching an hour, with the concrete cause.
 
+## Git and pull requests
+
+- For every increment that changes repository files, commit the scoped changes, push a `codex/` task branch to the existing configured remote, and create or update a pull request by default. Do not wait for a separate request or redundant confirmation. Follow an explicit user exception such as no PR, local-only work, or no push.
+- A review boundary includes a real PR with a verified URL. Review the changed files locally before opening it; a local diff review does not replace the PR. If part of the increment is blocked, submit the completed independent work and clearly describe the remaining dependency; use a draft PR when appropriate.
+- Keep private configuration, raw logs, game assets, editor bundles and saves out of commits. Do not merge a PR or publish a map release unless explicitly requested.
+- If a PR cannot be created, finish all available preparation and report the concrete blocker, the actual commit/branch state and the smallest action needed. State explicitly that no PR exists; never imply that one was opened.
+
 ## Evidence before claims
 
 - Keep `planned`, `implemented`, `statically_checked` and `verified_in_game` distinct.
@@ -50,6 +57,6 @@ Routine local, reversible work is authorized. Do not ask permission at each step
 
 Prepare exports and checks in the repository first. A deployment helper, when implemented after M1, must preview the exact file list, restrict writes to this project's own mod folder, back up its prior output and refuse path escapes. Never clear the parent mods directory, Workshop cache, game installation, or existing saves. Use fresh disposable saves for map tests; changing exported cells does not establish save compatibility.
 
-This task authorizes preparation and local development. Public publication is not part of the bootstrap task. Prepare a concrete release candidate and report its status; do not upload to Workshop, create a remote repository, send messages, or publish externally unless the user has requested that action. Once requested, follow that authorization without redundant confirmation loops.
+Routine commits, task-branch pushes and PR creation or updates in the existing configured repository follow the default workflow above. Map release and Workshop publication are separate actions: do not upload to Workshop, create a remote repository, send unrelated external messages, or publish a release unless the user has requested that action. A restriction on releasing the map does not itself disable the PR workflow; explicit no-PR, no-push or local-only instructions take precedence. Once an action is requested, follow that authorization without redundant confirmation loops.
 
 Do not change a `not_run` test to `passed`, empty a required file list, or weaken a gate merely to make a command green. Fix the actual problem or describe the limitation.
