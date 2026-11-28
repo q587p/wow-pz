@@ -10,4 +10,6 @@ Prepare a local test package and install only to this project's own mod director
 
 If GUI/game access is absent, finish all independent preparation and provide exact manual steps. Leave game outcomes `not_run` or `blocked`. Do not proceed to full city geometry until the necessary M1 evidence exists.
 
-Review changed files, update the compatibility record and STATUS, and report in Ukrainian. Explain any observed export format rather than claiming general B42 compatibility. Do not publish or add unrequested dependencies.
+Review changed files, update the compatibility record and STATUS, and report in Ukrainian. Explain any observed export format rather than claiming general B42 compatibility. Do not add unrequested dependencies.
+
+Do not publish map releases, upload to Steam Workshop or create a new remote repository unless explicitly requested. Ordinary commits, task-branch pushes and PR creation/updates in the existing configured repository are authorized; follow the default PR workflow in `AGENTS.md` without redundant confirmation, unless the user explicitly requests no PR, no push or local-only work.

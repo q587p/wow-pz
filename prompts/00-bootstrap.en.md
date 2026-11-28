@@ -21,7 +21,7 @@ Execute M0 / SW-001 and its relevant subtasks. Establish the actual local enviro
 
 If the editor or game cannot be accessed, complete all independent work and leave a precise minimal handoff: required application, exact operation, files/results needed and the next action. Do not call M0 verified or fabricate game evidence. Ask only for genuinely missing information that cannot be obtained from the available environment.
 
-Do not upload, publish, create a remote repository, modify unrelated mods or touch existing saves. Routine reversible work in this repository is already authorized.
+Do not publish map releases, upload to Steam Workshop or create a new remote repository unless explicitly requested. Ordinary commits, task-branch pushes and PR creation/updates in the existing configured repository are authorized; follow the default PR workflow in `AGENTS.md` without redundant confirmation, unless the user explicitly requests no PR, no push or local-only work. Do not modify unrelated mods or touch existing saves. Routine reversible work in this repository is already authorized.
 
 ## Finish
 

@@ -6,4 +6,6 @@ Select the earliest unblocked, uncompleted task whose dependencies are satisfied
 
 Complete one coherent increment, run only relevant checks, review changed files/map areas and update status. If a manual game/editor operation is the sole blocker, complete independent work and specify exactly what is needed. Never mark an unperformed game test as passed.
 
-Reply in Ukrainian with the result, exact validation, remaining uncertainty and next task. Keep task progress and evidence level separate. No automatic external publication, server setup, monetization or unrelated refactoring.
+Reply in Ukrainian with the result, exact validation, remaining uncertainty and next task. Keep task progress and evidence level separate. Do not set up servers, add monetization or perform unrelated refactoring.
+
+Do not publish map releases, upload to Steam Workshop or create a new remote repository unless explicitly requested. Ordinary commits, task-branch pushes and PR creation/updates in the existing configured repository are authorized; follow the default PR workflow in `AGENTS.md` without redundant confirmation, unless the user explicitly requests no PR, no push or local-only work.
