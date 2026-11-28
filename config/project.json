@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "project_name": "Stormwind PZ",
+  "mod_id": "StormwindPZ",
+  "map_id": "Stormwind",
+  "target_build_family": 42,
+  "primary_mode": "singleplayer",
+  "map_mode": "standalone_new_save",
+  "era": "vanilla_classic_era_inspired",
+  "runtime_root": "runtime/StormwindPZ",
+  "monetization": false,
+  "requires_project_server": false,
+  "external_mod_dependencies": [],
+  "status": "planning_scaffold"
+}

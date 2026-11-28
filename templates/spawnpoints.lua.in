@@ -1,0 +1,15 @@
+-- NON-DEPLOYABLE EXAMPLE. Replace with output verified against the selected editor/game.
+-- Do not assume the occupation key or coordinate units from this example.
+function SpawnPoints()
+    return {
+        ["{{OCCUPATION_KEY}}"] = {
+            {
+                worldX = {{WORLD_X}},
+                worldY = {{WORLD_Y}},
+                posX = {{POS_X}},
+                posY = {{POS_Y}},
+                posZ = {{POS_Z}}
+            }
+        }
+    }
+end

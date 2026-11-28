@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "status": "unverified",
+  "game_version": null,
+  "game_branch": null,
+  "mod_version_dir": null,
+  "tools_name": null,
+  "tools_version": null,
+  "tools_source_url": null,
+  "tiles_bundle": null,
+  "tiles_bundle_sha256": null,
+  "source_cell_size": null,
+  "runtime_cell_size": null,
+  "chunk_size": null,
+  "origin_cell_x": null,
+  "origin_cell_y": null,
+  "export_profile": null,
+  "required_runtime_files": [],
+  "verified_at": null,
+  "smoke_test": {
+    "status": "not_run",
+    "evidence": []
+  }
+}

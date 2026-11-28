@@ -1,0 +1,19 @@
+config/local.json
+build/
+dist/
+exports/
+backups/
+references/local/
+evidence/raw/
+__pycache__/
+*.pyc
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Generated runtime is reconstructed from retained editable sources.
+runtime/**
+!runtime/README.md
+!runtime/StormwindPZ/
+!runtime/StormwindPZ/.gitkeep
