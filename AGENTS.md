@@ -28,6 +28,7 @@ Routine local, reversible work is authorized. Do not ask permission at each step
 ## Git and pull requests
 
 - For every increment that changes repository files, commit the scoped changes, push a `codex/` task branch to the existing configured remote, and create or update a pull request by default. Do not wait for a separate request or redundant confirmation. Follow an explicit user exception such as no PR, local-only work, or no push.
+- An explicit user authorization persists until the authorized operation is complete. A later explicit approval supersedes an earlier restriction on that same operation. Continue the remaining commit, push and PR steps without asking again merely because of a retry, a tool change or a new conversation turn. Ask again only when the action falls outside the authorized scope or a mandatory action-time confirmation applies.
 - A review boundary includes a real PR with a verified URL. Review the changed files locally before opening it; a local diff review does not replace the PR. If part of the increment is blocked, submit the completed independent work and clearly describe the remaining dependency; use a draft PR when appropriate.
 - Keep private configuration, raw logs, game assets, editor bundles and saves out of commits. Do not merge a PR or publish a map release unless explicitly requested.
 - If a PR cannot be created, finish all available preparation and report the concrete blocker, the actual commit/branch state and the smallest action needed. State explicitly that no PR exists; never imply that one was opened.
