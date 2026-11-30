@@ -40,7 +40,7 @@ Routine local, reversible work is authorized. Do not ask permission at each step
 - A test passes only if it was actually performed. Record patch, tool versions, settings, tested export, outcome and evidence path.
 - If game/editor access is unavailable, state that explicitly. Never fabricate screenshots, performance measurements, game logs, successful loads or tile IDs.
 - Source cell size, runtime cell size, chunk size and world origin are separate measured settings. Do not globally replace 300 with 256, or rescale origins twice.
-- Rolling API documentation is a clue, not a pinned export contract. A real tiny editor export and successful load in the selected game patch establish the contract.
+- Use editor documentation and upstream source as guidance. If the tagged source build ID differs from the installed binary's build ID, record both and verify the commands, API calls, and output paths you rely on in the installed build. A real tiny editor export and successful load in the selected game patch establish the export contract.
 - Do not invent an unattended WorldEd CLI, binary compiler, `.source` format, spawn convention, biome channel or runtime Lua hook.
 
 ## Files and tools

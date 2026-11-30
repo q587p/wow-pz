@@ -14,6 +14,8 @@ One initial cell with ground, a small building, a valid room, door, window, roof
 
 Before starting the map, confirm interactive control of the editor you will use. In WorldEd, open `File → New World`, observe the dialog, then cancel it. For any other editor used, open and dismiss a menu or dialog. Record the editor build, the action and the visible response. If the window is unavailable, record the interaction check as `NOT_RUN`.
 
+The upstream tag identifies source build `20261115b`, and the installed editors report `20261119d`. Use the docs and tagged code to locate the expected controls and options. Verify the export command and options in the installed build and record the files it actually emits. If a script is needed, test each relied-on API call in that installed build before using it on project sources.
+
 Use the pinned PZ build with mods disabled and a fresh, isolated `-cachedir` to check the impact of the recorded `AngelCodeFont` errors. Read and navigate the main menu, Options and the New Game setup. Start a disposable vanilla singleplayer world and check the HUD, inventory, an item tooltip, a context menu and the pause menu. Check visible dialogue or tutorial text separately when available. Record the game build, UI language and any missing, garbled or unreadable text that affects navigation or play. Report menu and gameplay outcomes separately. Keep unchecked surfaces at `NOT_RUN`.
 
 Use the selected editors to create real sources and generated output. Save source under `source/`, custom runtime metadata under `source/runtime/`, and the assembled local mod under `runtime/StormwindPZ/`. Resolve templates from verified examples; do not hand-author binary files or infer a `.source` grammar from patch notes.
