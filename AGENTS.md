@@ -40,18 +40,20 @@ Routine local, reversible work is authorized. Do not ask permission at each step
 - A test passes only if it was actually performed. Record patch, tool versions, settings, tested export, outcome and evidence path.
 - If game/editor access is unavailable, state that explicitly. Never fabricate screenshots, performance measurements, game logs, successful loads or tile IDs.
 - Source cell size, runtime cell size, chunk size and world origin are separate measured settings. Do not globally replace 300 with 256, or rescale origins twice.
-- Rolling API documentation is a clue, not a pinned export contract. A real tiny editor export and successful load in the selected game patch establish the contract.
+- Use editor documentation and upstream source as guidance. If the tagged source build ID differs from the installed binary's build ID, record both and verify the commands, API calls, and output paths you rely on in the installed build. A real tiny editor export and successful load in the selected game patch establish the export contract.
 - Do not invent an unattended WorldEd CLI, binary compiler, `.source` format, spawn convention, biome channel or runtime Lua hook.
 
 ## Files and tools
 
 - Use `rg` first for searches. Inspect existing instructions in parent directories when applicable.
 - Local paths go in ignored `config/local.json`; copy from the example only when useful. Do not assume Steam's drive, the Windows username or the Zomboid data directory.
+- Keep installed portable mapping tools and their tiles in ignored `tools/local/`. Keep verification logs and other raw evidence in `evidence/raw/`. Record tool builds and archive SHA-256 checksums in `state/compatibility.json`.
 - `source/` holds editable world/building/terrain/art files. `runtime/StormwindPZ/` is generated deployable content. `templates/` contains non-deployable examples.
 - Keep sources and generated exports separate. Never manually patch binary map files.
 - Preserve empty `common/` in generated packages when required by the verified structure. Template layout is provisional until the local loader/export has been tested.
 - Prefer a dependency-free Python utility for small repository tasks. Do not introduce npm, Docker, a web backend, CI hosting or an external service without a concrete need.
 - Use stock game assets by reference. Do not commit/copy whole game installations, editor tiles bundles, saves, personal logs, credentials, or other modders' work without appropriate permission.
+- Before export, check every tile ID used by the map or building against both the configured editor tileset and the pinned game build. For generated buildings, check the emitted tile IDs. Record and resolve missing references before export. Missing sheets outside the asset's references are informational.
 - First inspect the selected editor's supported automation API. Editor Lua and game Lua are different environments.
 
 ## Local deployment and publication

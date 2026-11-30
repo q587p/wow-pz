@@ -12,13 +12,23 @@ One initial cell with ground, a small building, a valid room, door, window, roof
 
 ## Implementation
 
+Before starting the map, confirm interactive control of the editor you will use. In WorldEd, open `File → New World`, observe the dialog, then cancel it. For any other editor used, open and dismiss a menu or dialog. Record the editor build, the action and the visible response. If the window is unavailable, record the interaction check as `NOT_RUN`.
+
+The upstream tag identifies source build `20261115b`, and the installed editors report `20261119d`. Use the docs and tagged code to locate the expected controls and options. Verify the export command and options in the installed build and record the files it actually emits. If a script is needed, test each relied-on API call in that installed build before using it on project sources.
+
+Use the pinned PZ build with mods disabled and a fresh, isolated `-cachedir` to check the impact of the recorded `AngelCodeFont` errors. Read and navigate the main menu, Options and the New Game setup. Start a disposable vanilla singleplayer world and check the HUD, inventory, an item tooltip, a context menu and the pause menu. Check visible dialogue or tutorial text separately when available. Record the game build, UI language and any missing, garbled or unreadable text that affects navigation or play. Report menu and gameplay outcomes separately. Keep unchecked surfaces at `NOT_RUN`.
+
 Use the selected editors to create real sources and generated output. Save source under `source/`, custom runtime metadata under `source/runtime/`, and the assembled local mod under `runtime/StormwindPZ/`. Resolve templates from verified examples; do not hand-author binary files or infer a `.source` grammar from patch notes.
 
 Record the actual relative output list in `required_runtime_files`, including geometry and every required companion. Keep the first local-test package possible while game status is still `not_run`; static success must not be labelled game verification.
 
+For the first smoke export, record the actual locations of `mod.info`, `map.info` and the map data. The current checker expects `map.info` under the version directory, while the editor's documented layout places it at `common/media/maps/<map_id>/map.info`. If this mismatch blocks the first preflight, record the block and manually inspect the real export before the isolated game test. Keep the exported layout intact. After the pinned game build discovers the mod and loads the test map, update `tools/project_check.py --runtime` to validate the confirmed layout and rerun it against the same export.
+
 ## Acceptance
 
+- Every tile ID used by the cell, including any generated building references, is checked against the configured editor tileset and the pinned game build before export. Missing sheets outside the cell's references are informational.
 - Mod discovery and standalone-map selection are confirmed.
+- The runtime checker requires the metadata paths established by the real export and game load, and passes against that same export.
 - Spawn, movement, door/window interaction, room/roof behavior and container access work.
 - A zombie can follow the intended doorway route.
 - Save/quit/reload succeeds.

@@ -5,6 +5,7 @@ exports/
 backups/
 references/local/
 evidence/raw/
+/tools/local/
 __pycache__/
 *.pyc
 *.log
