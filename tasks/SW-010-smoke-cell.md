@@ -18,6 +18,7 @@ Record the actual relative output list in `required_runtime_files`, including ge
 
 ## Acceptance
 
+- Every tile ID used by the cell, including any generated building references, is checked against the configured editor tileset and the pinned game build before export. Missing sheets outside the cell's references are informational.
 - Mod discovery and standalone-map selection are confirmed.
 - Spawn, movement, door/window interaction, room/roof behavior and container access work.
 - A zombie can follow the intended doorway route.
