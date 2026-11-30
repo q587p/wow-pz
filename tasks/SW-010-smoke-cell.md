@@ -1,6 +1,8 @@
 # SW-010 — Prove the editor-to-game path
 
-Milestone: M1. Task state: todo. Evidence stage: planned. Depends on the verified parts of M0; parent of SW-011–SW-015.
+Milestone: M1. Task state: blocked on interactive editor and game access. Evidence stage: statically_checked (terrain input masks). Depends on the verified parts of M0; parent of SW-011–SW-015.
+
+The current increment covers SW-011–SW-013. See the [evidence and handoff](../evidence/M1-first-cell.md) for the terrain masks, proposed origin, export procedure and pending checks. SW-014 and SW-015 remain planned for the next increment.
 
 ## Outcome
 
