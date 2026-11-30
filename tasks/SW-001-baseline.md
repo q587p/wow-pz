@@ -1,6 +1,6 @@
 # SW-001 — Establish the local Build 42 baseline
 
-Milestone: M0. Task state: blocked. Evidence stage: statically_checked (repository and observed environment only). Parent acceptance: SW-002–SW-005 in the roadmap.
+Milestone: M0. Task state: review. Evidence stage: statically_checked (local environment and initial export profile). Parent acceptance: SW-002–SW-005 in the roadmap.
 
 ## Outcome
 
@@ -33,7 +33,7 @@ Review only changed files and the evidence used. Report completion separately fr
 
 ## Результат інкременту — 2026-11-28
 
-Незалежну частину виконано й передано на рев'ю. M0 залишається `blocked`, оскільки SW-002 та SW-003 ще не пройдені. [Звіт, докази, точні перевірки та мінімальна передача роботи](../evidence/M0-environment.md).
+У першому інкременті M0 був `blocked` через SW-002 і SW-003. Нижче наведено стан на той момент. [Первинний звіт](../evidence/M0-environment.md).
 
 | Підзадача | Прогрес / доказ | Результат і залежність |
 | --- | --- | --- |
@@ -43,4 +43,14 @@ Review only changed files and the evidence used. Report completion separately fr
 | SW-004 | done / statically_checked | Збережено Vanilla / Classic Era, парк, без порту; обрано офіційний Blizzard City Tour і заповнено журнал у references/README.md. Наявний перелік районів не розширено. |
 | SW-005 | done / statically_checked | Каркас збережено, checker пройдено, source/runtime/evidence розділено, описано ручний цикл без пакувальника чи deployment helper. Doctor/runtime blockers залишені явними. |
 
-Export, завантаження мапи, спавн, колізії, лут, save/reload: **NOT_RUN**. Ізольований запуск процесу гри для читання версії не є smoke test. Наступний малий крок після рев'ю — розблокувати SW-002; не починати будувати місто чи M1 автоматично.
+Експорт, завантаження мапи, спавн, колізії, лут і save/reload — **NOT_RUN**. Для цього інкременту ізольований запуск гри підтвердив версію.
+
+## Результат SW-002 і SW-003 — 2026-11-29
+
+| Підзадача | Прогрес / доказ | Результат |
+| --- | --- | --- |
+| SW-002 | done / statically_checked | Перевірено походження, SHA-256 і вміст архівів. Усі три редактори завершили запуск із build `20261119d` і завантажили 538 із 545 записів каталогу. Сім відсутніх аркушів зафіксовано, основні штатні аркуші для майбутньої проби наявні. |
+| SW-003 | done / statically_checked | Вибрано Native256 і GUI `Export Complete Mod (8x8)`. Зафіксовано додавання origin у комірках і очікуване дерево `common` з опційним `42.0`. Контракт завантажувача та фактичні файли перевірятимуться в M1. |
+| SW-001 / M0 | review / statically_checked | Критерії підготовки виконано. GUI-дії, справжній експорт і завантаження мапи залишаються відкритими перевірками. |
+
+[Точні докази, Lua й мінімальна передача роботи](../evidence/M0-editor-toolchain.md). M1 лишається `todo`, всі тести власної мапи **NOT_RUN**.

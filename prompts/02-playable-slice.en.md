@@ -11,3 +11,5 @@ Implement only the necessary geometry, interiors, verified room/container/spawn/
 At slice completion run an inspection session and an ordinary survival session with recorded settings, no debug supplies in the latter. Resolve blockers to starting, finding supplies, taking shelter, moving between routes and save/reload. Modern stock items are an acknowledged prototype limitation.
 
 Review changed files and changed map areas, update STATUS/task evidence and report in Ukrainian. Propose the next small subtask only after this increment is reviewed. Do not begin city-wide expansion until M2 acceptance is met.
+
+Follow the commit, task-branch push and pull request workflow in `AGENTS.md` for the existing configured repository. A public map release, a Steam Workshop upload and creation of a new remote repository each require an explicit request.

@@ -8,4 +8,4 @@ Complete one coherent increment, run only relevant checks, review changed files/
 
 Reply in Ukrainian with the result, exact validation, remaining uncertainty and next task. Keep task progress and evidence level separate. Do not set up servers, add monetization or perform unrelated refactoring.
 
-Do not publish map releases, upload to Steam Workshop or create a new remote repository unless explicitly requested. Ordinary commits, task-branch pushes and PR creation/updates in the existing configured repository are authorized; follow the default PR workflow in `AGENTS.md` without redundant confirmation, unless the user explicitly requests no PR, no push or local-only work.
+Follow the commit, task-branch push and pull request workflow in `AGENTS.md` for the existing configured repository. A public map release, a Steam Workshop upload and creation of a new remote repository each require an explicit request.

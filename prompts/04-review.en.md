@@ -7,3 +7,5 @@ Check correctness, source/export separation, actual versus claimed test executio
 Report findings in Ukrainian, ordered by severity, with a concrete file/area, consequence and minimal remedy. If no material findings exist, say so and list any remaining unrun acceptance checks. Do not infer “playable” from a successful JSON check. Distinguish code defects from unresolved manual validation.
 
 After review, identify whether this increment is ready for the next task. Do not move to a later milestone by silently weakening its acceptance criteria.
+
+If an explicitly requested review fix changes repository files, follow the commit, task-branch push and pull request workflow in `AGENTS.md` for the existing configured repository. A public map release, a Steam Workshop upload and creation of a new remote repository each require an explicit request.
