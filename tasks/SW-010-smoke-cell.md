@@ -16,10 +16,13 @@ Use the selected editors to create real sources and generated output. Save sourc
 
 Record the actual relative output list in `required_runtime_files`, including geometry and every required companion. Keep the first local-test package possible while game status is still `not_run`; static success must not be labelled game verification.
 
+For the first smoke export, record the actual locations of `mod.info`, `map.info` and the map data. The current checker expects `map.info` under the version directory, while the editor's documented layout places it at `common/media/maps/<map_id>/map.info`. If this mismatch blocks the first preflight, record the block and manually inspect the real export before the isolated game test. Keep the exported layout intact. After the pinned game build discovers the mod and loads the test map, update `tools/project_check.py --runtime` to validate the confirmed layout and rerun it against the same export.
+
 ## Acceptance
 
 - Every tile ID used by the cell, including any generated building references, is checked against the configured editor tileset and the pinned game build before export. Missing sheets outside the cell's references are informational.
 - Mod discovery and standalone-map selection are confirmed.
+- The runtime checker requires the metadata paths established by the real export and game load, and passes against that same export.
 - Spawn, movement, door/window interaction, room/roof behavior and container access work.
 - A zombie can follow the intended doorway route.
 - Save/quit/reload succeeds.
