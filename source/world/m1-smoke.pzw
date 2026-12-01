@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<world version="1.0" width="1" height="1" cellFormat="native-256">
+  <BMPToTMX>
+    <tmxexportdir path="../terrain" />
+    <assign-maps-to-world checked="true" />
+    <warn-unknown-colors checked="true" />
+  </BMPToTMX>
+  <bmp path="../terrain/m1-smoke.png" x="0" y="0" width="1" height="1" />
+</world>

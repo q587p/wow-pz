@@ -1,10 +1,10 @@
 # SW-010 — Prove the editor-to-game path
 
-Milestone: M1. Task state: blocked on interactive editor and game access. Evidence stage: statically_checked (terrain input masks). Depends on the verified parts of M0; parent of SW-011–SW-015.
+Milestone: M1. Task state: blocked on interactive editor and game access. Evidence stage: statically_checked (terrain masks and initial WorldEd project). Depends on the verified parts of M0; parent of SW-011–SW-015.
 
 The current increment covers SW-011–SW-013. See the [evidence and handoff](../evidence/M1-first-cell.md) for the terrain masks, proposed origin, export procedure and pending checks. SW-014 and SW-015 remain planned for the next increment.
 
-SW-011 preflight reproduced a `File` menu response in WorldEd 20261119d after per-app approval. Windows showed the lock screen before the `New...` dialog could be verified. Resume in the unlocked session at that command.
+SW-011 preflight reproduced a `File` menu response in WorldEd 20261119d after per-app approval. A hidden WorldEd diagnostic later opened `source/world/m1-smoke.pzw` and validated the BMP conversion setup. Continue by opening that project and running the normal `BMP To TMX → All Cells…` command. Verify the resulting TMX in the editor.
 
 ## Outcome
 
@@ -16,7 +16,7 @@ One initial cell with ground, a small building, a valid room, door, window, roof
 
 ## Implementation
 
-Before starting the map, confirm interactive control of the editor you will use. In WorldEd, open `File → New World`, observe the dialog, then cancel it. For any other editor used, open and dismiss a menu or dialog. Record the editor build, the action and the visible response. If the window is unavailable, record the interaction check as `NOT_RUN`.
+Before authoring in an editor, confirm interactive control with the relevant menu or dialog. For the retained WorldEd project, use `File → Open…`. Record the editor build, the action and the visible response. If the window is unavailable, record the interaction check as `NOT_RUN`.
 
 The upstream tag identifies source build `20261115b`, and the installed editors report `20261119d`. Use the docs and tagged code to locate the expected controls and options. Verify the export command and options in the installed build and record the files it actually emits. If a script is needed, test each relied-on API call in that installed build before using it on project sources.
 
