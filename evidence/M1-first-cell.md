@@ -9,7 +9,7 @@
 | База | Прийнятий M0 міститься в `main` на `b990138`. [PR комплекту редакторів](https://github.com/q587p/wow-pz/pull/2) |
 | Гра | Ізольований запуск підтвердив 42.22.2, ревізію `3d39148846`. Steam manifest підтвердив build `26486631`, гілку `public`. |
 | Редактори | SHA-256 трьох установлених EXE збіглися з відповідними файлами перевіреного ZIP 43.00B261119d. Журнали M0 тієї збірки повідомляють `20261119d`. |
-| Інтерактивний доступ | Computer Use повернув `not approved to use` окремо для WorldEd, TileZed і BuildingEd. Дії в редакторах — `NOT_RUN`. |
+| Інтерактивний доступ | Спочатку Computer Use повернув `not approved to use` для трьох редакторів. Після дозволу для WorldEd вікно ідентифіковано як `Untitled - PZWorldEd - Build 20261119d`. Натискання відкрило меню `File`: дерево доступності показало `New...` з ідентифікатором `MainWindow.actionNew`. Наступні дії повернули `user input was detected in this window` і `failed to activate captured window`. Наступний знімок показав екран блокування Windows. Відкриття діалогу `New...` — `NOT_RUN`. Перевірки GUI TileZed і BuildingEd — `NOT_RUN`. |
 | Меню і шрифти PZ | Із `-nosteam` і новим тимчасовим `-cachedir` гра знову зареєструвала помилки `mainfont_0.png`, `mainfont2_0.png` та `zomboidDialogue.bmfc_0.png`. Журнал дійшов до виходу з `TISLogoState`, а процес відповідав. Керованого вікна гри не повернуто, тому меню, читабельність і гра залишаються `NOT_RUN`. Зупинено тільки тестовий процес. Файлів світу — **0**. |
 
 SHA-256 журналу гри — `c2d7d3f848511e758fc0c0c7570f31fa6e02bc76c451ed21c32c475cc28bf7ae`. Приватні `console.txt` і `version.txt` збережено в ігнорованому `evidence/raw/m1-first-cell/`.

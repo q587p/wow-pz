@@ -4,6 +4,8 @@ Milestone: M1. Task state: blocked on interactive editor and game access. Eviden
 
 The current increment covers SW-011–SW-013. See the [evidence and handoff](../evidence/M1-first-cell.md) for the terrain masks, proposed origin, export procedure and pending checks. SW-014 and SW-015 remain planned for the next increment.
 
+SW-011 preflight reproduced a `File` menu response in WorldEd 20261119d after per-app approval. Windows showed the lock screen before the `New...` dialog could be verified. Resume in the unlocked session at that command.
+
 ## Outcome
 
 A tiny real map that loads in the pinned game, plus a repeatable export and a verified seam between two cells before city-scale work.
