@@ -1,6 +1,6 @@
 # SW-001 — Establish the local Build 42 baseline
 
-Milestone: M0. Task state: review. Evidence stage: statically_checked (local environment and initial export profile). Parent acceptance: SW-002–SW-005 in the roadmap.
+Milestone: M0. Task state: done. Evidence stage: statically_checked (local environment and initial export profile). Parent acceptance: SW-002–SW-005 in the roadmap.
 
 ## Outcome
 
