@@ -13,6 +13,8 @@ __pycache__/
 .DS_Store
 Thumbs.db
 /source/**/.pzeditor/
+/source/**/*.pzw.bak
+/source/**/*.tbx.bak
 
 # Generated runtime is reconstructed from retained editable sources.
 runtime/**

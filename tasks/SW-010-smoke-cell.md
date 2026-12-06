@@ -1,10 +1,10 @@
 # SW-010 — Prove the editor-to-game path
 
-Milestone: M1. Task state: blocked on interactive editor and game access. Evidence stage: statically_checked (terrain masks and initial WorldEd project). Depends on the verified parts of M0; parent of SW-011–SW-015.
+Milestone: M1. Task state: paused at the owner's request. Evidence stage: statically_checked (editable sources and editor export). Depends on the verified parts of M0; parent of SW-011–SW-015.
 
 The current increment covers SW-011–SW-013. See the [evidence and handoff](../evidence/M1-first-cell.md) for the terrain masks, proposed origin, export procedure and pending checks. SW-014 and SW-015 remain planned for the next increment.
 
-SW-011 preflight reproduced a `File` menu response in WorldEd 20261119d after per-app approval. A hidden WorldEd diagnostic later opened `source/world/m1-smoke.pzw` and validated the BMP conversion setup. Continue by opening that project and running the normal `BMP To TMX → All Cells…` command. Verify the resulting TMX in the editor.
+SW-011 produced the PZW, TMX, TBX and zombie heatmap. SW-012 exported and staged the first complete local package, with the spawn file written separately by WorldEd. SW-013 paused after an isolated game launch and before mod discovery or map selection. Resume from the game window with the staged package.
 
 ## Outcome
 
